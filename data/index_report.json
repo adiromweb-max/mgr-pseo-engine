@@ -1,8 +1,64 @@
 {
-  "checked": "2026-11-25T18:33:37.981163Z",
-  "published": 217,
-  "indexed": 182,
+  "checked": "2026-12-03T09:50:15.266564Z",
+  "published": 225,
+  "indexed": 192,
   "pages": [
+    {
+      "url": "https://www.minigoldenretrievers.com/guide/mini-golden-retriever-puppy-price-norman-oklahoma/",
+      "verdict": "NEUTRAL",
+      "state": "URL is unknown to Google",
+      "lastCrawl": null,
+      "canonical": null
+    },
+    {
+      "url": "https://www.minigoldenretrievers.com/guide/mini-golden-retriever-puppy-price-frederick-maryland/",
+      "verdict": "NEUTRAL",
+      "state": "URL is unknown to Google",
+      "lastCrawl": null,
+      "canonical": null
+    },
+    {
+      "url": "https://www.minigoldenretrievers.com/guide/mini-golden-retriever-puppy-price-annapolis-maryland/",
+      "verdict": "NEUTRAL",
+      "state": "URL is unknown to Google",
+      "lastCrawl": null,
+      "canonical": null
+    },
+    {
+      "url": "https://www.minigoldenretrievers.com/guide/mini-golden-retriever-puppy-price-columbia-missouri/",
+      "verdict": "NEUTRAL",
+      "state": "URL is unknown to Google",
+      "lastCrawl": null,
+      "canonical": null
+    },
+    {
+      "url": "https://www.minigoldenretrievers.com/guide/mini-golden-retriever-puppy-price-chesapeake-virginia/",
+      "verdict": "NEUTRAL",
+      "state": "URL is unknown to Google",
+      "lastCrawl": null,
+      "canonical": null
+    },
+    {
+      "url": "https://www.minigoldenretrievers.com/guide/mini-golden-retriever-puppy-price-roanoke-virginia/",
+      "verdict": "NEUTRAL",
+      "state": "URL is unknown to Google",
+      "lastCrawl": null,
+      "canonical": null
+    },
+    {
+      "url": "https://www.minigoldenretrievers.com/guide/mini-golden-retriever-puppy-price-arlington-virginia/",
+      "verdict": "NEUTRAL",
+      "state": "URL is unknown to Google",
+      "lastCrawl": null,
+      "canonical": null
+    },
+    {
+      "url": "https://www.minigoldenretrievers.com/guide/mini-golden-retriever-puppy-price-mobile-alabama/",
+      "verdict": "NEUTRAL",
+      "state": "URL is unknown to Google",
+      "lastCrawl": null,
+      "canonical": null
+    },
     {
       "url": "https://www.minigoldenretrievers.com/guide/mini-golden-retriever-puppy-price-norfolk-virginia/",
       "verdict": "NEUTRAL",
@@ -12,17 +68,17 @@
     },
     {
       "url": "https://www.minigoldenretrievers.com/guide/mini-golden-retriever-puppy-price-harrisburg-pennsylvania/",
-      "verdict": "NEUTRAL",
-      "state": "URL is unknown to Google",
-      "lastCrawl": null,
-      "canonical": null
+      "verdict": "PASS",
+      "state": "Submitted and indexed",
+      "lastCrawl": "2026-12-02T22:02:51Z",
+      "canonical": "https://www.minigoldenretrievers.com/guide/mini-golden-retriever-puppy-price-harrisburg-pennsylvania/"
     },
     {
       "url": "https://www.minigoldenretrievers.com/guide/mini-golden-retriever-puppy-price-lancaster-pennsylvania/",
-      "verdict": "NEUTRAL",
-      "state": "URL is unknown to Google",
-      "lastCrawl": null,
-      "canonical": null
+      "verdict": "PASS",
+      "state": "Submitted and indexed",
+      "lastCrawl": "2026-12-02T21:10:39Z",
+      "canonical": "https://www.minigoldenretrievers.com/guide/mini-golden-retriever-puppy-price-lancaster-pennsylvania/"
     },
     {
       "url": "https://www.minigoldenretrievers.com/guide/mini-golden-retriever-puppy-price-boulder-colorado/",
@@ -47,10 +103,10 @@
     },
     {
       "url": "https://www.minigoldenretrievers.com/guide/mini-golden-retriever-puppy-price-bend-oregon/",
-      "verdict": "NEUTRAL",
-      "state": "URL is unknown to Google",
-      "lastCrawl": null,
-      "canonical": null
+      "verdict": "PASS",
+      "state": "Submitted and indexed",
+      "lastCrawl": "2026-11-28T01:08:27Z",
+      "canonical": "https://www.minigoldenretrievers.com/guide/mini-golden-retriever-puppy-price-bend-oregon/"
     },
     {
       "url": "https://www.minigoldenretrievers.com/guide/mini-golden-retriever-puppy-price-princeton-new-jersey/",
@@ -82,10 +138,10 @@
     },
     {
       "url": "https://www.minigoldenretrievers.com/guide/mini-golden-retriever-puppy-price-franklin-tennessee/",
-      "verdict": "NEUTRAL",
-      "state": "URL is unknown to Google",
-      "lastCrawl": null,
-      "canonical": null
+      "verdict": "PASS",
+      "state": "Submitted and indexed",
+      "lastCrawl": "2026-11-27T07:12:07Z",
+      "canonical": "https://www.minigoldenretrievers.com/guide/mini-golden-retriever-puppy-price-franklin-tennessee/"
     },
     {
       "url": "https://www.minigoldenretrievers.com/guide/mini-golden-retriever-puppy-price-marietta-georgia/",
@@ -110,24 +166,24 @@
     },
     {
       "url": "https://www.minigoldenretrievers.com/guide/mini-golden-retriever-puppy-price-rock-hill-south-carolina/",
-      "verdict": "NEUTRAL",
-      "state": "URL is unknown to Google",
-      "lastCrawl": null,
-      "canonical": null
+      "verdict": "PASS",
+      "state": "Submitted and indexed",
+      "lastCrawl": "2026-11-30T01:10:17Z",
+      "canonical": "https://www.minigoldenretrievers.com/guide/mini-golden-retriever-puppy-price-rock-hill-south-carolina/"
     },
     {
       "url": "https://www.minigoldenretrievers.com/guide/mini-golden-retriever-puppy-price-myrtle-beach-south-carolina/",
-      "verdict": "NEUTRAL",
-      "state": "URL is unknown to Google",
-      "lastCrawl": null,
-      "canonical": null
+      "verdict": "PASS",
+      "state": "Submitted and indexed",
+      "lastCrawl": "2026-11-29T23:10:03Z",
+      "canonical": "https://www.minigoldenretrievers.com/guide/mini-golden-retriever-puppy-price-myrtle-beach-south-carolina/"
     },
     {
       "url": "https://www.minigoldenretrievers.com/guide/mini-golden-retriever-puppy-price-spartanburg-south-carolina/",
-      "verdict": "NEUTRAL",
-      "state": "URL is unknown to Google",
-      "lastCrawl": null,
-      "canonical": null
+      "verdict": "PASS",
+      "state": "Submitted and indexed",
+      "lastCrawl": "2026-11-30T00:11:58Z",
+      "canonical": "https://www.minigoldenretrievers.com/guide/mini-golden-retriever-puppy-price-spartanburg-south-carolina/"
     },
     {
       "url": "https://www.minigoldenretrievers.com/guide/mini-golden-retriever-puppy-price-wilmington-north-carolina/",
@@ -147,14 +203,14 @@
       "url": "https://www.minigoldenretrievers.com/guide/mini-golden-retriever-puppy-price-pensacola-florida/",
       "verdict": "PASS",
       "state": "Submitted and indexed",
-      "lastCrawl": "2026-11-11T23:44:44Z",
+      "lastCrawl": "2026-11-27T11:55:58Z",
       "canonical": "https://www.minigoldenretrievers.com/guide/mini-golden-retriever-puppy-price-pensacola-florida/"
     },
     {
       "url": "https://www.minigoldenretrievers.com/guide/mini-golden-retriever-puppy-price-gainesville-florida/",
       "verdict": "PASS",
       "state": "Submitted and indexed",
-      "lastCrawl": "2026-11-12T00:03:42Z",
+      "lastCrawl": "2026-11-28T01:53:27Z",
       "canonical": "https://www.minigoldenretrievers.com/guide/mini-golden-retriever-puppy-price-gainesville-florida/"
     },
     {
@@ -175,14 +231,14 @@
       "url": "https://www.minigoldenretrievers.com/guide/mini-golden-retriever-puppy-price-riverside-california/",
       "verdict": "PASS",
       "state": "Submitted and indexed",
-      "lastCrawl": "2026-11-13T13:07:27Z",
+      "lastCrawl": "2026-12-01T23:48:05Z",
       "canonical": "https://www.minigoldenretrievers.com/guide/mini-golden-retriever-puppy-price-riverside-california/"
     },
     {
       "url": "https://www.minigoldenretrievers.com/guide/mini-golden-retriever-puppy-price-irvine-california/",
       "verdict": "PASS",
       "state": "Submitted and indexed",
-      "lastCrawl": "2026-11-13T13:40:26Z",
+      "lastCrawl": "2026-11-28T19:50:57Z",
       "canonical": "https://www.minigoldenretrievers.com/guide/mini-golden-retriever-puppy-price-irvine-california/"
     },
     {
@@ -203,7 +259,7 @@
       "url": "https://www.minigoldenretrievers.com/guide/mini-golden-retriever-puppy-price-frisco-texas/",
       "verdict": "PASS",
       "state": "Submitted and indexed",
-      "lastCrawl": "2026-11-13T06:40:32Z",
+      "lastCrawl": "2026-11-29T03:38:31Z",
       "canonical": "https://www.minigoldenretrievers.com/guide/mini-golden-retriever-puppy-price-frisco-texas/"
     },
     {
@@ -217,21 +273,21 @@
       "url": "https://www.minigoldenretrievers.com/guide/mini-golden-retriever-puppy-price-birmingham-alabama/",
       "verdict": "PASS",
       "state": "Submitted and indexed",
-      "lastCrawl": "2026-11-18T15:28:57Z",
+      "lastCrawl": "2026-11-27T08:45:44Z",
       "canonical": "https://www.minigoldenretrievers.com/guide/mini-golden-retriever-puppy-price-birmingham-alabama/"
     },
     {
       "url": "https://www.minigoldenretrievers.com/guide/mini-golden-retriever-puppy-price-santa-fe-new-mexico/",
       "verdict": "PASS",
       "state": "Submitted and indexed",
-      "lastCrawl": "2026-11-09T12:34:24Z",
+      "lastCrawl": "2026-11-28T05:38:29Z",
       "canonical": "https://www.minigoldenretrievers.com/guide/mini-golden-retriever-puppy-price-santa-fe-new-mexico/"
     },
     {
       "url": "https://www.minigoldenretrievers.com/guide/mini-golden-retriever-puppy-price-albuquerque-new-mexico/",
       "verdict": "PASS",
       "state": "Submitted and indexed",
-      "lastCrawl": "2026-11-13T20:54:29Z",
+      "lastCrawl": "2026-11-30T16:23:34Z",
       "canonical": "https://www.minigoldenretrievers.com/guide/mini-golden-retriever-puppy-price-albuquerque-new-mexico/"
     },
     {
@@ -245,7 +301,7 @@
       "url": "https://www.minigoldenretrievers.com/guide/mini-golden-retriever-puppy-price-little-rock-arkansas/",
       "verdict": "PASS",
       "state": "Submitted and indexed",
-      "lastCrawl": "2026-11-16T18:33:42Z",
+      "lastCrawl": "2026-11-27T13:23:31Z",
       "canonical": "https://www.minigoldenretrievers.com/guide/mini-golden-retriever-puppy-price-little-rock-arkansas/"
     },
     {
@@ -271,17 +327,17 @@
     },
     {
       "url": "https://www.minigoldenretrievers.com/guide/mini-golden-retriever-puppy-price-cedar-rapids-iowa/",
-      "verdict": "NEUTRAL",
-      "state": "URL is unknown to Google",
-      "lastCrawl": null,
-      "canonical": null
+      "verdict": "PASS",
+      "state": "Submitted and indexed",
+      "lastCrawl": "2026-11-27T07:37:14Z",
+      "canonical": "https://www.minigoldenretrievers.com/guide/mini-golden-retriever-puppy-price-cedar-rapids-iowa/"
     },
     {
       "url": "https://www.minigoldenretrievers.com/guide/mini-golden-retriever-puppy-price-des-moines-iowa/",
-      "verdict": "NEUTRAL",
-      "state": "URL is unknown to Google",
-      "lastCrawl": null,
-      "canonical": null
+      "verdict": "PASS",
+      "state": "Submitted and indexed",
+      "lastCrawl": "2026-11-27T06:27:43Z",
+      "canonical": "https://www.minigoldenretrievers.com/guide/mini-golden-retriever-puppy-price-des-moines-iowa/"
     },
     {
       "url": "https://www.minigoldenretrievers.com/guide/mini-golden-retriever-puppy-price-kansas-city-kansas/",
@@ -371,7 +427,7 @@
       "url": "https://www.minigoldenretrievers.com/guide/mini-golden-retriever-puppy-price-oklahoma-city-oklahoma/",
       "verdict": "PASS",
       "state": "Submitted and indexed",
-      "lastCrawl": "2026-11-16T19:04:21Z",
+      "lastCrawl": "2026-12-02T17:59:10Z",
       "canonical": "https://www.minigoldenretrievers.com/guide/mini-golden-retriever-puppy-price-oklahoma-city-oklahoma/"
     },
     {
@@ -399,14 +455,14 @@
       "url": "https://www.minigoldenretrievers.com/guide/mini-golden-retriever-puppy-price-germantown-maryland/",
       "verdict": "PASS",
       "state": "Submitted and indexed",
-      "lastCrawl": "2026-11-07T12:38:30Z",
+      "lastCrawl": "2026-11-27T09:00:59Z",
       "canonical": "https://www.minigoldenretrievers.com/guide/mini-golden-retriever-puppy-price-germantown-maryland/"
     },
     {
       "url": "https://www.minigoldenretrievers.com/guide/mini-golden-retriever-puppy-price-columbia-maryland/",
       "verdict": "PASS",
       "state": "Submitted and indexed",
-      "lastCrawl": "2026-11-07T07:02:12Z",
+      "lastCrawl": "2026-12-01T11:09:11Z",
       "canonical": "https://www.minigoldenretrievers.com/guide/mini-golden-retriever-puppy-price-columbia-maryland/"
     },
     {
@@ -420,14 +476,14 @@
       "url": "https://www.minigoldenretrievers.com/guide/mini-golden-retriever-puppy-price-fort-wayne-indiana/",
       "verdict": "PASS",
       "state": "Submitted and indexed",
-      "lastCrawl": "2026-11-07T12:09:34Z",
+      "lastCrawl": "2026-12-03T03:33:43Z",
       "canonical": "https://www.minigoldenretrievers.com/guide/mini-golden-retriever-puppy-price-fort-wayne-indiana/"
     },
     {
       "url": "https://www.minigoldenretrievers.com/guide/mini-golden-retriever-puppy-price-indianapolis-indiana/",
       "verdict": "PASS",
       "state": "Submitted and indexed",
-      "lastCrawl": "2026-11-11T03:00:51Z",
+      "lastCrawl": "2026-12-02T20:25:39Z",
       "canonical": "https://www.minigoldenretrievers.com/guide/mini-golden-retriever-puppy-price-indianapolis-indiana/"
     },
     {
@@ -441,7 +497,7 @@
       "url": "https://www.minigoldenretrievers.com/guide/mini-golden-retriever-puppy-price-st-louis-missouri/",
       "verdict": "PASS",
       "state": "Submitted and indexed",
-      "lastCrawl": "2026-11-10T01:45:14Z",
+      "lastCrawl": "2026-12-02T11:40:38Z",
       "canonical": "https://www.minigoldenretrievers.com/guide/mini-golden-retriever-puppy-price-st-louis-missouri/"
     },
     {
@@ -483,14 +539,14 @@
       "url": "https://www.minigoldenretrievers.com/guide/mini-golden-retriever-puppy-price-saint-paul-minnesota/",
       "verdict": "PASS",
       "state": "Submitted and indexed",
-      "lastCrawl": "2026-11-13T09:39:29Z",
+      "lastCrawl": "2026-12-03T02:18:42Z",
       "canonical": "https://www.minigoldenretrievers.com/guide/mini-golden-retriever-puppy-price-saint-paul-minnesota/"
     },
     {
       "url": "https://www.minigoldenretrievers.com/guide/mini-golden-retriever-puppy-price-minneapolis-minnesota/",
       "verdict": "PASS",
       "state": "Submitted and indexed",
-      "lastCrawl": "2026-11-06T08:33:15Z",
+      "lastCrawl": "2026-11-30T03:41:05Z",
       "canonical": "https://www.minigoldenretrievers.com/guide/mini-golden-retriever-puppy-price-minneapolis-minnesota/"
     },
     {
@@ -504,21 +560,21 @@
       "url": "https://www.minigoldenretrievers.com/guide/mini-golden-retriever-puppy-price-salem-oregon/",
       "verdict": "PASS",
       "state": "Submitted and indexed",
-      "lastCrawl": "2026-11-11T23:25:53Z",
+      "lastCrawl": "2026-11-29T15:53:39Z",
       "canonical": "https://www.minigoldenretrievers.com/guide/mini-golden-retriever-puppy-price-salem-oregon/"
     },
     {
       "url": "https://www.minigoldenretrievers.com/guide/mini-golden-retriever-puppy-price-portland-oregon/",
       "verdict": "PASS",
       "state": "Submitted and indexed",
-      "lastCrawl": "2026-11-09T16:37:43Z",
+      "lastCrawl": "2026-11-30T06:48:46Z",
       "canonical": "https://www.minigoldenretrievers.com/guide/mini-golden-retriever-puppy-price-portland-oregon/"
     },
     {
       "url": "https://www.minigoldenretrievers.com/guide/mini-golden-retriever-puppy-price-henderson-nevada/",
       "verdict": "PASS",
       "state": "Submitted and indexed",
-      "lastCrawl": "2026-11-06T09:49:15Z",
+      "lastCrawl": "2026-11-27T10:25:45Z",
       "canonical": "https://www.minigoldenretrievers.com/guide/mini-golden-retriever-puppy-price-henderson-nevada/"
     },
     {
@@ -553,21 +609,21 @@
       "url": "https://www.minigoldenretrievers.com/guide/mini-golden-retriever-puppy-price-bellevue-washington/",
       "verdict": "PASS",
       "state": "Submitted and indexed",
-      "lastCrawl": "2026-11-21T07:05:06Z",
+      "lastCrawl": "2026-12-02T00:28:36Z",
       "canonical": "https://www.minigoldenretrievers.com/guide/mini-golden-retriever-puppy-price-bellevue-washington/"
     },
     {
       "url": "https://www.minigoldenretrievers.com/guide/mini-golden-retriever-puppy-price-vancouver-washington/",
       "verdict": "PASS",
       "state": "Submitted and indexed",
-      "lastCrawl": "2026-11-10T10:30:16Z",
+      "lastCrawl": "2026-11-29T21:24:15Z",
       "canonical": "https://www.minigoldenretrievers.com/guide/mini-golden-retriever-puppy-price-vancouver-washington/"
     },
     {
       "url": "https://www.minigoldenretrievers.com/guide/mini-golden-retriever-puppy-price-tacoma-washington/",
       "verdict": "PASS",
       "state": "Submitted and indexed",
-      "lastCrawl": "2026-10-21T04:17:40Z",
+      "lastCrawl": "2026-11-27T07:43:43Z",
       "canonical": "https://www.minigoldenretrievers.com/guide/mini-golden-retriever-puppy-price-tacoma-washington/"
     },
     {
@@ -595,7 +651,7 @@
       "url": "https://www.minigoldenretrievers.com/guide/mini-golden-retriever-puppy-price-mesa-arizona/",
       "verdict": "PASS",
       "state": "Submitted and indexed",
-      "lastCrawl": "2026-11-05T19:06:45Z",
+      "lastCrawl": "2026-11-25T17:07:24Z",
       "canonical": "https://www.minigoldenretrievers.com/guide/mini-golden-retriever-puppy-price-mesa-arizona/"
     },
     {
@@ -616,14 +672,14 @@
       "url": "https://www.minigoldenretrievers.com/guide/mini-golden-retriever-puppy-price-ann-arbor-michigan/",
       "verdict": "PASS",
       "state": "Submitted and indexed",
-      "lastCrawl": "2026-11-06T06:03:15Z",
+      "lastCrawl": "2026-12-02T08:11:05Z",
       "canonical": "https://www.minigoldenretrievers.com/guide/mini-golden-retriever-puppy-price-ann-arbor-michigan/"
     },
     {
       "url": "https://www.minigoldenretrievers.com/guide/mini-golden-retriever-puppy-price-rockford-illinois/",
       "verdict": "PASS",
       "state": "Submitted and indexed",
-      "lastCrawl": "2026-11-13T03:53:23Z",
+      "lastCrawl": "2026-11-27T20:03:44Z",
       "canonical": "https://www.minigoldenretrievers.com/guide/mini-golden-retriever-puppy-price-rockford-illinois/"
     },
     {
@@ -637,7 +693,7 @@
       "url": "https://www.minigoldenretrievers.com/guide/mini-golden-retriever-puppy-price-aurora-illinois/",
       "verdict": "PASS",
       "state": "Submitted and indexed",
-      "lastCrawl": "2026-11-13T03:03:23Z",
+      "lastCrawl": "2026-11-30T14:06:08Z",
       "canonical": "https://www.minigoldenretrievers.com/guide/mini-golden-retriever-puppy-price-aurora-illinois/"
     },
     {
@@ -679,14 +735,14 @@
       "url": "https://www.minigoldenretrievers.com/guide/mini-golden-retriever-puppy-price-akron-ohio/",
       "verdict": "PASS",
       "state": "Submitted and indexed",
-      "lastCrawl": "2026-11-10T12:14:13Z",
+      "lastCrawl": "2026-11-30T18:03:42Z",
       "canonical": "https://www.minigoldenretrievers.com/guide/mini-golden-retriever-puppy-price-akron-ohio/"
     },
     {
       "url": "https://www.minigoldenretrievers.com/guide/mini-golden-retriever-puppy-price-toledo-ohio/",
       "verdict": "PASS",
       "state": "Submitted and indexed",
-      "lastCrawl": "2026-11-15T17:56:30Z",
+      "lastCrawl": "2026-12-01T06:19:11Z",
       "canonical": "https://www.minigoldenretrievers.com/guide/mini-golden-retriever-puppy-price-toledo-ohio/"
     },
     {
@@ -735,28 +791,28 @@
       "url": "https://www.minigoldenretrievers.com/guide/mini-golden-retriever-puppy-price-yonkers-new-york/",
       "verdict": "PASS",
       "state": "Submitted and indexed",
-      "lastCrawl": "2026-11-09T15:07:42Z",
+      "lastCrawl": "2026-11-29T22:20:33Z",
       "canonical": "https://www.minigoldenretrievers.com/guide/mini-golden-retriever-puppy-price-yonkers-new-york/"
     },
     {
       "url": "https://www.minigoldenretrievers.com/guide/mini-golden-retriever-puppy-price-syracuse-new-york/",
       "verdict": "PASS",
       "state": "Submitted and indexed",
-      "lastCrawl": "2026-11-06T19:29:33Z",
+      "lastCrawl": "2026-12-02T03:23:45Z",
       "canonical": "https://www.minigoldenretrievers.com/guide/mini-golden-retriever-puppy-price-syracuse-new-york/"
     },
     {
       "url": "https://www.minigoldenretrievers.com/guide/mini-golden-retriever-puppy-price-albany-new-york/",
       "verdict": "PASS",
       "state": "Submitted and indexed",
-      "lastCrawl": "2026-11-10T13:00:13Z",
+      "lastCrawl": "2026-12-02T18:36:54Z",
       "canonical": "https://www.minigoldenretrievers.com/guide/mini-golden-retriever-puppy-price-albany-new-york/"
     },
     {
       "url": "https://www.minigoldenretrievers.com/guide/mini-golden-retriever-puppy-price-cape-coral-florida/",
       "verdict": "PASS",
       "state": "Submitted and indexed",
-      "lastCrawl": "2026-11-12T09:33:19Z",
+      "lastCrawl": "2026-11-28T03:08:27Z",
       "canonical": "https://www.minigoldenretrievers.com/guide/mini-golden-retriever-puppy-price-cape-coral-florida/"
     },
     {
@@ -770,21 +826,21 @@
       "url": "https://www.minigoldenretrievers.com/guide/mini-golden-retriever-puppy-price-st-petersburg-florida/",
       "verdict": "PASS",
       "state": "Submitted and indexed",
-      "lastCrawl": "2026-11-11T20:05:51Z",
+      "lastCrawl": "2026-12-02T19:10:41Z",
       "canonical": "https://www.minigoldenretrievers.com/guide/mini-golden-retriever-puppy-price-st-petersburg-florida/"
     },
     {
       "url": "https://www.minigoldenretrievers.com/guide/mini-golden-retriever-puppy-price-fort-lauderdale-florida/",
       "verdict": "PASS",
       "state": "Submitted and indexed",
-      "lastCrawl": "2026-11-09T22:00:21Z",
+      "lastCrawl": "2026-11-29T21:43:02Z",
       "canonical": "https://www.minigoldenretrievers.com/guide/mini-golden-retriever-puppy-price-fort-lauderdale-florida/"
     },
     {
       "url": "https://www.minigoldenretrievers.com/guide/mini-golden-retriever-puppy-price-bakersfield-california/",
       "verdict": "PASS",
       "state": "Submitted and indexed",
-      "lastCrawl": "2026-11-05T16:36:41Z",
+      "lastCrawl": "2026-11-30T14:43:34Z",
       "canonical": "https://www.minigoldenretrievers.com/guide/mini-golden-retriever-puppy-price-bakersfield-california/"
     },
     {
@@ -805,14 +861,14 @@
       "url": "https://www.minigoldenretrievers.com/guide/mini-golden-retriever-puppy-price-fresno-california/",
       "verdict": "PASS",
       "state": "Submitted and indexed",
-      "lastCrawl": "2026-11-05T20:59:10Z",
+      "lastCrawl": "2026-11-27T14:14:12Z",
       "canonical": "https://www.minigoldenretrievers.com/guide/mini-golden-retriever-puppy-price-fresno-california/"
     },
     {
       "url": "https://www.minigoldenretrievers.com/guide/mini-golden-retriever-puppy-price-plano-texas/",
       "verdict": "PASS",
       "state": "Submitted and indexed",
-      "lastCrawl": "2026-11-12T23:14:27Z",
+      "lastCrawl": "2026-11-28T11:53:31Z",
       "canonical": "https://www.minigoldenretrievers.com/guide/mini-golden-retriever-puppy-price-plano-texas/"
     },
     {
@@ -826,28 +882,28 @@
       "url": "https://www.minigoldenretrievers.com/guide/mini-golden-retriever-puppy-price-arlington-texas/",
       "verdict": "PASS",
       "state": "Submitted and indexed",
-      "lastCrawl": "2026-11-09T17:37:47Z",
+      "lastCrawl": "2026-11-27T15:03:29Z",
       "canonical": "https://www.minigoldenretrievers.com/guide/mini-golden-retriever-puppy-price-arlington-texas/"
     },
     {
       "url": "https://www.minigoldenretrievers.com/guide/mini-golden-retriever-puppy-price-el-paso-texas/",
       "verdict": "PASS",
       "state": "Submitted and indexed",
-      "lastCrawl": "2026-11-05T15:07:19Z",
+      "lastCrawl": "2026-11-27T11:15:48Z",
       "canonical": "https://www.minigoldenretrievers.com/guide/mini-golden-retriever-puppy-price-el-paso-texas/"
     },
     {
       "url": "https://www.minigoldenretrievers.com/guide/mini-golden-retriever-puppy-price-fort-worth-texas/",
       "verdict": "PASS",
       "state": "Submitted and indexed",
-      "lastCrawl": "2026-11-05T16:22:16Z",
+      "lastCrawl": "2026-11-26T00:37:24Z",
       "canonical": "https://www.minigoldenretrievers.com/guide/mini-golden-retriever-puppy-price-fort-worth-texas/"
     },
     {
       "url": "https://www.minigoldenretrievers.com/guide/mini-golden-retriever-puppy-price-iowa/",
       "verdict": "PASS",
       "state": "Submitted and indexed",
-      "lastCrawl": "2026-10-21T01:41:38Z",
+      "lastCrawl": "2026-11-27T03:54:37Z",
       "canonical": "https://www.minigoldenretrievers.com/guide/mini-golden-retriever-puppy-price-iowa/"
     },
     {
@@ -868,7 +924,7 @@
       "url": "https://www.minigoldenretrievers.com/guide/mini-golden-retriever-puppy-price-connecticut/",
       "verdict": "PASS",
       "state": "Submitted and indexed",
-      "lastCrawl": "2026-11-05T20:44:50Z",
+      "lastCrawl": "2026-11-26T21:47:45Z",
       "canonical": "https://www.minigoldenretrievers.com/guide/mini-golden-retriever-puppy-price-connecticut/"
     },
     {
@@ -882,7 +938,7 @@
       "url": "https://www.minigoldenretrievers.com/guide/mini-golden-retriever-puppy-price-kentucky/",
       "verdict": "PASS",
       "state": "Submitted and indexed",
-      "lastCrawl": "2026-11-11T00:30:52Z",
+      "lastCrawl": "2026-11-26T23:24:24Z",
       "canonical": "https://www.minigoldenretrievers.com/guide/mini-golden-retriever-puppy-price-kentucky/"
     },
     {
@@ -903,21 +959,21 @@
       "url": "https://www.minigoldenretrievers.com/guide/mini-golden-retriever-puppy-price-maryland/",
       "verdict": "PASS",
       "state": "Submitted and indexed",
-      "lastCrawl": "2026-11-10T20:45:52Z",
+      "lastCrawl": "2026-11-27T09:35:48Z",
       "canonical": "https://www.minigoldenretrievers.com/guide/mini-golden-retriever-puppy-price-maryland/"
     },
     {
       "url": "https://www.minigoldenretrievers.com/guide/mini-golden-retriever-puppy-price-indiana/",
       "verdict": "PASS",
       "state": "Submitted and indexed",
-      "lastCrawl": "2026-11-10T08:00:19Z",
+      "lastCrawl": "2026-12-02T04:01:13Z",
       "canonical": "https://www.minigoldenretrievers.com/guide/mini-golden-retriever-puppy-price-indiana/"
     },
     {
       "url": "https://www.minigoldenretrievers.com/guide/mini-golden-retriever-puppy-price-missouri/",
       "verdict": "PASS",
       "state": "Submitted and indexed",
-      "lastCrawl": "2026-11-13T08:24:33Z",
+      "lastCrawl": "2026-11-27T11:40:47Z",
       "canonical": "https://www.minigoldenretrievers.com/guide/mini-golden-retriever-puppy-price-missouri/"
     },
     {
@@ -931,7 +987,7 @@
       "url": "https://www.minigoldenretrievers.com/guide/mini-golden-retriever-puppy-price-minnesota/",
       "verdict": "PASS",
       "state": "Submitted and indexed",
-      "lastCrawl": "2026-11-05T19:44:11Z",
+      "lastCrawl": "2026-12-01T18:38:46Z",
       "canonical": "https://www.minigoldenretrievers.com/guide/mini-golden-retriever-puppy-price-minnesota/"
     },
     {
@@ -952,21 +1008,21 @@
       "url": "https://www.minigoldenretrievers.com/guide/mini-golden-retriever-micro/",
       "verdict": "PASS",
       "state": "Submitted and indexed",
-      "lastCrawl": "2026-10-28T19:41:56Z",
+      "lastCrawl": "2026-12-03T01:55:53Z",
       "canonical": "https://www.minigoldenretrievers.com/guide/mini-golden-retriever-micro/"
     },
     {
       "url": "https://www.minigoldenretrievers.com/guide/mini-golden-retriever-dwarf/",
       "verdict": "PASS",
       "state": "Submitted and indexed",
-      "lastCrawl": "2026-11-02T07:17:01Z",
+      "lastCrawl": "2026-11-29T22:39:18Z",
       "canonical": "https://www.minigoldenretrievers.com/guide/mini-golden-retriever-dwarf/"
     },
     {
       "url": "https://www.minigoldenretrievers.com/guide/mini-golden-retriever-small-mini/",
       "verdict": "PASS",
       "state": "Submitted and indexed",
-      "lastCrawl": "2026-10-19T11:50:30Z",
+      "lastCrawl": "2026-11-27T01:53:22Z",
       "canonical": "https://www.minigoldenretrievers.com/guide/mini-golden-retriever-small-mini/"
     },
     {
@@ -980,7 +1036,7 @@
       "url": "https://www.minigoldenretrievers.com/guide/mini-golden-retriever-toy/",
       "verdict": "PASS",
       "state": "Submitted and indexed",
-      "lastCrawl": "2026-10-28T18:51:56Z",
+      "lastCrawl": "2026-12-02T22:10:52Z",
       "canonical": "https://www.minigoldenretrievers.com/guide/mini-golden-retriever-toy/"
     },
     {
@@ -1043,7 +1099,7 @@
       "url": "https://www.minigoldenretrievers.com/guide/mini-golden-retriever-brand-breed-overview-florida/",
       "verdict": "PASS",
       "state": "Submitted and indexed",
-      "lastCrawl": "2026-11-15T19:14:49Z",
+      "lastCrawl": "2026-11-22T01:43:01Z",
       "canonical": "https://www.minigoldenretrievers.com/guide/mini-golden-retriever-brand-breed-overview-florida/"
     },
     {
@@ -1099,7 +1155,7 @@
       "url": "https://www.minigoldenretrievers.com/guide/mini-golden-retriever-puppy-price-boston-massachusetts/",
       "verdict": "PASS",
       "state": "Submitted and indexed",
-      "lastCrawl": "2026-10-11T16:40:30Z",
+      "lastCrawl": "2026-11-30T20:33:41Z",
       "canonical": "https://www.minigoldenretrievers.com/guide/mini-golden-retriever-puppy-price-boston-massachusetts/"
     },
     {
@@ -1127,7 +1183,7 @@
       "url": "https://www.minigoldenretrievers.com/guide/mini-golden-retriever-puppy-price-washington/",
       "verdict": "PASS",
       "state": "Submitted and indexed",
-      "lastCrawl": "2026-10-29T05:41:58Z",
+      "lastCrawl": "2026-12-03T01:10:45Z",
       "canonical": "https://www.minigoldenretrievers.com/guide/mini-golden-retriever-puppy-price-washington/"
     },
     {
@@ -1216,9 +1272,9 @@
     },
     {
       "url": "https://www.minigoldenretrievers.com/guide/mini-golden-retriever-puppy-price-memphis-tennessee/",
-      "verdict": "NEUTRAL",
-      "state": "Crawled - currently not indexed",
-      "lastCrawl": "2026-09-29T22:11:06Z",
+      "verdict": "PASS",
+      "state": "Submitted and indexed",
+      "lastCrawl": "2026-11-27T04:39:08Z",
       "canonical": "https://www.minigoldenretrievers.com/guide/mini-golden-retriever-puppy-price-memphis-tennessee/"
     },
     {
@@ -1309,7 +1365,7 @@
       "url": "https://www.minigoldenretrievers.com/guide/mini-golden-retriever-puppy-price-charleston-south-carolina/",
       "verdict": "PASS",
       "state": "Submitted and indexed",
-      "lastCrawl": "2026-11-02T16:39:32Z",
+      "lastCrawl": "2026-11-29T22:58:05Z",
       "canonical": "https://www.minigoldenretrievers.com/guide/mini-golden-retriever-puppy-price-charleston-south-carolina/"
     },
     {
@@ -1379,7 +1435,7 @@
       "url": "https://www.minigoldenretrievers.com/guide/mini-golden-retriever-puppy-price-new-york/",
       "verdict": "PASS",
       "state": "Submitted and indexed",
-      "lastCrawl": "2026-11-19T15:04:20Z",
+      "lastCrawl": "2026-11-27T01:54:22Z",
       "canonical": "https://www.minigoldenretrievers.com/guide/mini-golden-retriever-puppy-price-new-york/"
     },
     {
@@ -1414,7 +1470,7 @@
       "url": "https://www.minigoldenretrievers.com/guide/mini-golden-retriever-puppy-price-raleigh-north-carolina/",
       "verdict": "PASS",
       "state": "Submitted and indexed",
-      "lastCrawl": "2026-11-13T18:26:47Z",
+      "lastCrawl": "2026-12-03T03:10:50Z",
       "canonical": "https://www.minigoldenretrievers.com/guide/mini-golden-retriever-puppy-price-raleigh-north-carolina/"
     },
     {
@@ -1463,7 +1519,7 @@
       "url": "https://www.minigoldenretrievers.com/guide/mini-golden-retriever-puppy-price-san-diego-california/",
       "verdict": "PASS",
       "state": "Submitted and indexed",
-      "lastCrawl": "2026-11-05T19:13:11Z",
+      "lastCrawl": "2026-11-27T12:18:15Z",
       "canonical": "https://www.minigoldenretrievers.com/guide/mini-golden-retriever-puppy-price-san-diego-california/"
     },
     {
@@ -1512,7 +1568,7 @@
       "url": "https://www.minigoldenretrievers.com/guide/mini-golden-retriever-puppy-price-tampa-florida/",
       "verdict": "PASS",
       "state": "Submitted and indexed",
-      "lastCrawl": "2026-11-06T11:59:28Z",
+      "lastCrawl": "2026-12-02T00:13:06Z",
       "canonical": "https://www.minigoldenretrievers.com/guide/mini-golden-retriever-puppy-price-tampa-florida/"
     },
     {

@@ -1,7 +1,7 @@
 {
- "total": 229,
+ "total": 239,
  "existing_already_built": 74,
- "new_to_generate": 155,
+ "new_to_generate": 165,
  "note": "price-by-city (safe intent) + variations. NO sale/core/general-price (they cannibalize homepage).",
  "pages": [
   "price: puppy price | Texas",
@@ -232,6 +232,16 @@
   "price: puppy price | Idaho",
   "price: puppy price | Coeur d'Alene, Idaho",
   "price: puppy price | Mississippi",
-  "price: puppy price | Jackson, Mississippi"
+  "price: puppy price | Jackson, Mississippi",
+  "price: puppy price | Gulfport, Mississippi",
+  "price: puppy price | Rhode Island",
+  "price: puppy price | Providence, Rhode Island",
+  "price: puppy price | New Hampshire",
+  "price: puppy price | Manchester, New Hampshire",
+  "price: puppy price | Maine",
+  "price: puppy price | Portland, Maine",
+  "price: puppy price | Vermont",
+  "price: puppy price | Burlington, Vermont",
+  "price: puppy price | Alaska"
  ]
 }
