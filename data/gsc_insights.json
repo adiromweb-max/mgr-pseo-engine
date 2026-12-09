@@ -1,37 +1,48 @@
 {
- "generated": "2026-12-03",
+ "generated": "2026-12-09",
  "strengthen": [
   {
    "page": "https://www.minigoldenretrievers.com/guide/mini-golden-retriever-brand-breed-overview-florida/",
    "queries": [
     {
-     "q": "mini golden retriever",
-     "clicks": 2,
-     "impr": 96,
-     "pos": 21.1
-    },
-    {
      "q": "miniature golden retriever",
-     "clicks": 2,
-     "impr": 86,
-     "pos": 11.1
+     "clicks": 1,
+     "impr": 90,
+     "pos": 11.7
     },
     {
-     "q": "mini golden",
-     "clicks": 1,
-     "impr": 39,
-     "pos": 16.2
+     "q": "mini golden retriever",
+     "clicks": 3,
+     "impr": 88,
+     "pos": 23.7
     },
     {
      "q": "golden retriever mini",
      "clicks": 0,
-     "impr": 37,
-     "pos": 27
+     "impr": 27,
+     "pos": 27.8
     },
     {
-     "q": "miniature golden retriever for sale",
+     "q": "mini golden",
      "clicks": 0,
-     "impr": 37,
+     "impr": 26,
+     "pos": 15.1
+    },
+    {
+     "q": "small golden retriever",
+     "clicks": 2,
+     "impr": 23,
+     "pos": 20.6
+    }
+   ]
+  },
+  {
+   "page": "https://www.minigoldenretrievers.com/guide/mini-golden-retriever-puppy-price-san-diego-california/",
+   "queries": [
+    {
+     "q": "golden retriever puppies san diego",
+     "clicks": 0,
+     "impr": 32,
      "pos": 26.8
     }
    ]
@@ -42,8 +53,8 @@
     {
      "q": "golden cavalier size",
      "clicks": 0,
-     "impr": 16,
-     "pos": 8.4
+     "impr": 19,
+     "pos": 8.2
     }
    ]
   },
@@ -53,8 +64,19 @@
     {
      "q": "miniature golden retriever",
      "clicks": 0,
-     "impr": 15,
-     "pos": 20.1
+     "impr": 14,
+     "pos": 21.3
+    }
+   ]
+  },
+  {
+   "page": "https://www.minigoldenretrievers.com/guide/mini-golden-retriever-puppy-price-memphis-tennessee/",
+   "queries": [
+    {
+     "q": "golden retriever puppies",
+     "clicks": 0,
+     "impr": 13,
+     "pos": 27.8
     }
    ]
   },
@@ -64,8 +86,8 @@
     {
      "q": "golden retriever price",
      "clicks": 0,
-     "impr": 12,
-     "pos": 14.9
+     "impr": 13,
+     "pos": 18.3
     }
    ]
   }
@@ -73,12 +95,26 @@
  "low_ctr": [],
  "cannibalization": [
   {
-   "query": "golden retriever mini",
-   "impressions": 57,
+   "query": "miniature golden retrievers",
+   "impressions": 52,
    "pages": [
     {
      "page": "https://www.minigoldenretrievers.com/guide/mini-golden-retriever-brand-breed-overview-florida/",
-     "impr": 37
+     "impr": 27
+    },
+    {
+     "page": "https://www.minigoldenretrievers.com/guide/mini-golden-retriever-small-mini/",
+     "impr": 14
+    }
+   ]
+  },
+  {
+   "query": "golden retriever mini",
+   "impressions": 51,
+   "pages": [
+    {
+     "page": "https://www.minigoldenretrievers.com/guide/mini-golden-retriever-brand-breed-overview-florida/",
+     "impr": 27
     },
     {
      "page": "https://www.minigoldenretrievers.com/guide/mini-golden-retriever-small-mini/",
@@ -88,11 +124,11 @@
   },
   {
    "query": "small golden retriever",
-   "impressions": 50,
+   "impressions": 44,
    "pages": [
     {
      "page": "https://www.minigoldenretrievers.com/guide/mini-golden-retriever-brand-breed-overview-florida/",
-     "impr": 32
+     "impr": 23
     },
     {
      "page": "https://www.minigoldenretrievers.com/guide/mini-golden-retriever-small-mini/",
@@ -102,7 +138,7 @@
   },
   {
    "query": "full grown mini golden retriever",
-   "impressions": 19,
+   "impressions": 20,
    "pages": [
     {
      "page": "https://www.minigoldenretrievers.com/guide/mini-golden-retriever-brand-breed-overview-florida/",
@@ -116,77 +152,83 @@
   },
   {
    "query": "small golden retrievers",
+   "impressions": 19,
+   "pages": [
+    {
+     "page": "https://www.minigoldenretrievers.com/guide/mini-golden-retriever-brand-breed-overview-florida/",
+     "impr": 8
+    },
+    {
+     "page": "https://www.minigoldenretrievers.com/guide/mini-golden-retriever-brand-breed-overview-new-york/",
+     "impr": 6
+    },
+    {
+     "page": "https://www.minigoldenretrievers.com/guide/mini-golden-retriever-small-mini/",
+     "impr": 5
+    }
+   ]
+  },
+  {
+   "query": "mini golden retriever breeders near me",
    "impressions": 14,
    "pages": [
     {
      "page": "https://www.minigoldenretrievers.com/guide/mini-golden-retriever-brand-breed-overview-florida/",
-     "impr": 7
+     "impr": 5
     },
     {
-     "page": "https://www.minigoldenretrievers.com/guide/mini-golden-retriever-brand-breed-overview-new-york/",
-     "impr": 4
+     "page": "https://www.minigoldenretrievers.com/guide/mini-golden-retriever-puppy-price-rochester-new-york/",
+     "impr": 5
     }
    ]
   },
   {
    "query": "mini goldens",
-   "impressions": 12,
+   "impressions": 11,
    "pages": [
     {
      "page": "https://www.minigoldenretrievers.com/guide/mini-golden-retriever-brand-breed-overview-florida/",
-     "impr": 9
+     "impr": 8
     },
     {
      "page": "https://www.minigoldenretrievers.com/guide/mini-golden-retriever-brand-breed-overview-new-york/",
      "impr": 3
     }
    ]
-  },
-  {
-   "query": "mini golden retriever breeders near me",
-   "impressions": 11,
-   "pages": [
-    {
-     "page": "https://www.minigoldenretrievers.com/guide/mini-golden-retriever-brand-breed-overview-florida/",
-     "impr": 6
-    },
-    {
-     "page": "https://www.minigoldenretrievers.com/guide/mini-golden-retriever-puppy-price-rochester-new-york/",
-     "impr": 4
-    }
-   ]
   }
  ],
  "geo_demand": {
-  "Florida": 24,
-  "Kansas": 12,
-  "Long Island, New York": 3,
+  "Florida": 30,
+  "Chattanooga, Tennessee": 15,
+  "Kansas": 14,
+  "Long Island, New York": 5,
+  "Wichita, Kansas": 4,
   "California": 3,
-  "Wichita, Kansas": 3,
-  "Chattanooga, Tennessee": 2,
+  "Georgia": 2,
   "Baton Rouge, Louisiana": 2,
   "Lexington, Kentucky": 2,
   "Little Rock, Arkansas": 2,
-  "Georgia": 1,
+  "New York": 1,
+  "Bend, Oregon": 1,
   "Allentown, Pennsylvania": 1,
   "Riverside, California": 1
  },
  "expansion": {
   "enabled": true,
-  "pending_before": 12,
+  "pending_before": 14,
   "added": [
-   "Gulfport, Mississippi",
-   "Rhode Island",
-   "Providence, Rhode Island",
-   "New Hampshire",
-   "Manchester, New Hampshire",
-   "Maine",
-   "Portland, Maine",
-   "Vermont",
-   "Burlington, Vermont",
-   "Alaska"
+   "Anchorage, Alaska",
+   "Delaware",
+   "Wilmington, Delaware",
+   "Montana",
+   "Billings, Montana",
+   "Bozeman, Montana",
+   "South Dakota",
+   "Sioux Falls, South Dakota",
+   "North Dakota",
+   "Fargo, North Dakota"
   ],
-  "total_pages_in_map": 239,
+  "total_pages_in_map": 249,
   "cap": 280
  }
 }

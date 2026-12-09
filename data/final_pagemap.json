@@ -1,7 +1,7 @@
 {
- "total": 239,
+ "total": 249,
  "existing_already_built": 74,
- "new_to_generate": 165,
+ "new_to_generate": 175,
  "note": "price-by-city (safe intent) + variations. NO sale/core/general-price (they cannibalize homepage).",
  "pages": [
   "price: puppy price | Texas",
@@ -242,6 +242,16 @@
   "price: puppy price | Portland, Maine",
   "price: puppy price | Vermont",
   "price: puppy price | Burlington, Vermont",
-  "price: puppy price | Alaska"
+  "price: puppy price | Alaska",
+  "price: puppy price | Anchorage, Alaska",
+  "price: puppy price | Delaware",
+  "price: puppy price | Wilmington, Delaware",
+  "price: puppy price | Montana",
+  "price: puppy price | Billings, Montana",
+  "price: puppy price | Bozeman, Montana",
+  "price: puppy price | South Dakota",
+  "price: puppy price | Sioux Falls, South Dakota",
+  "price: puppy price | North Dakota",
+  "price: puppy price | Fargo, North Dakota"
  ]
 }
