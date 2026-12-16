@@ -1,38 +1,38 @@
 {
- "generated": "2026-12-09",
+ "generated": "2026-12-16",
  "strengthen": [
   {
    "page": "https://www.minigoldenretrievers.com/guide/mini-golden-retriever-brand-breed-overview-florida/",
    "queries": [
     {
      "q": "miniature golden retriever",
-     "clicks": 1,
-     "impr": 90,
-     "pos": 11.7
+     "clicks": 3,
+     "impr": 97,
+     "pos": 9.5
     },
     {
      "q": "mini golden retriever",
      "clicks": 3,
-     "impr": 88,
-     "pos": 23.7
-    },
-    {
-     "q": "golden retriever mini",
-     "clicks": 0,
-     "impr": 27,
-     "pos": 27.8
-    },
-    {
-     "q": "mini golden",
-     "clicks": 0,
-     "impr": 26,
-     "pos": 15.1
+     "impr": 56,
+     "pos": 25.2
     },
     {
      "q": "small golden retriever",
      "clicks": 2,
-     "impr": 23,
-     "pos": 20.6
+     "impr": 20,
+     "pos": 11.4
+    },
+    {
+     "q": "how long do mini golden retrievers live",
+     "clicks": 0,
+     "impr": 19,
+     "pos": 7.7
+    },
+    {
+     "q": "mini golden",
+     "clicks": 0,
+     "impr": 18,
+     "pos": 14.9
     }
    ]
   },
@@ -42,8 +42,14 @@
     {
      "q": "golden retriever puppies san diego",
      "clicks": 0,
-     "impr": 32,
-     "pos": 26.8
+     "impr": 35,
+     "pos": 25.3
+    },
+    {
+     "q": "golden retriever puppies for sale san diego",
+     "clicks": 0,
+     "impr": 25,
+     "pos": 25.2
     }
    ]
   },
@@ -53,8 +59,8 @@
     {
      "q": "golden cavalier size",
      "clicks": 0,
-     "impr": 19,
-     "pos": 8.2
+     "impr": 18,
+     "pos": 8
     }
    ]
   },
@@ -65,18 +71,7 @@
      "q": "miniature golden retriever",
      "clicks": 0,
      "impr": 14,
-     "pos": 21.3
-    }
-   ]
-  },
-  {
-   "page": "https://www.minigoldenretrievers.com/guide/mini-golden-retriever-puppy-price-memphis-tennessee/",
-   "queries": [
-    {
-     "q": "golden retriever puppies",
-     "clicks": 0,
-     "impr": 13,
-     "pos": 27.8
+     "pos": 14.1
     }
    ]
   },
@@ -90,80 +85,91 @@
      "pos": 18.3
     }
    ]
+  },
+  {
+   "page": "https://www.minigoldenretrievers.com/guide/mini-golden-retriever-puppy-price-memphis-tennessee/",
+   "queries": [
+    {
+     "q": "golden retriever puppies memphis",
+     "clicks": 0,
+     "impr": 10,
+     "pos": 18.3
+    }
+   ]
   }
  ],
  "low_ctr": [],
  "cannibalization": [
   {
    "query": "miniature golden retrievers",
-   "impressions": 52,
+   "impressions": 46,
    "pages": [
     {
      "page": "https://www.minigoldenretrievers.com/guide/mini-golden-retriever-brand-breed-overview-florida/",
-     "impr": 27
+     "impr": 24
     },
     {
      "page": "https://www.minigoldenretrievers.com/guide/mini-golden-retriever-small-mini/",
      "impr": 14
-    }
-   ]
-  },
-  {
-   "query": "golden retriever mini",
-   "impressions": 51,
-   "pages": [
-    {
-     "page": "https://www.minigoldenretrievers.com/guide/mini-golden-retriever-brand-breed-overview-florida/",
-     "impr": 27
-    },
-    {
-     "page": "https://www.minigoldenretrievers.com/guide/mini-golden-retriever-small-mini/",
-     "impr": 19
     }
    ]
   },
   {
    "query": "small golden retriever",
-   "impressions": 44,
+   "impressions": 42,
    "pages": [
     {
      "page": "https://www.minigoldenretrievers.com/guide/mini-golden-retriever-brand-breed-overview-florida/",
-     "impr": 23
+     "impr": 20
     },
     {
      "page": "https://www.minigoldenretrievers.com/guide/mini-golden-retriever-small-mini/",
-     "impr": 14
+     "impr": 15
+    }
+   ]
+  },
+  {
+   "query": "golden retriever mini",
+   "impressions": 41,
+   "pages": [
+    {
+     "page": "https://www.minigoldenretrievers.com/guide/mini-golden-retriever-small-mini/",
+     "impr": 21
+    },
+    {
+     "page": "https://www.minigoldenretrievers.com/guide/mini-golden-retriever-brand-breed-overview-florida/",
+     "impr": 15
     }
    ]
   },
   {
    "query": "full grown mini golden retriever",
-   "impressions": 20,
+   "impressions": 16,
    "pages": [
     {
      "page": "https://www.minigoldenretrievers.com/guide/mini-golden-retriever-brand-breed-overview-florida/",
-     "impr": 13
+     "impr": 10
     },
     {
      "page": "https://www.minigoldenretrievers.com/guide/mini-golden-retriever-brand-breed-overview-new-york/",
-     "impr": 5
+     "impr": 4
     }
    ]
   },
   {
    "query": "small golden retrievers",
-   "impressions": 19,
+   "impressions": 16,
    "pages": [
     {
-     "page": "https://www.minigoldenretrievers.com/guide/mini-golden-retriever-brand-breed-overview-florida/",
-     "impr": 8
-    },
-    {
-     "page": "https://www.minigoldenretrievers.com/guide/mini-golden-retriever-brand-breed-overview-new-york/",
+     "page": "https://www.minigoldenretrievers.com/guide/mini-golden-retriever-small-mini/",
      "impr": 6
     },
     {
-     "page": "https://www.minigoldenretrievers.com/guide/mini-golden-retriever-small-mini/",
+     "page": "https://www.minigoldenretrievers.com/guide/mini-golden-retriever-brand-breed-overview-florida/",
+     "impr": 5
+    },
+    {
+     "page": "https://www.minigoldenretrievers.com/guide/mini-golden-retriever-brand-breed-overview-new-york/",
      "impr": 5
     }
    ]
@@ -173,61 +179,50 @@
    "impressions": 14,
    "pages": [
     {
-     "page": "https://www.minigoldenretrievers.com/guide/mini-golden-retriever-brand-breed-overview-florida/",
-     "impr": 5
+     "page": "https://www.minigoldenretrievers.com/guide/mini-golden-retriever-puppy-price-rochester-new-york/",
+     "impr": 6
     },
     {
-     "page": "https://www.minigoldenretrievers.com/guide/mini-golden-retriever-puppy-price-rochester-new-york/",
-     "impr": 5
+     "page": "https://www.minigoldenretrievers.com/guide/mini-golden-retriever-brand-breed-overview-florida/",
+     "impr": 4
     }
    ]
   },
   {
-   "query": "mini goldens",
-   "impressions": 11,
+   "query": "golden retriever cost",
+   "impressions": 10,
    "pages": [
     {
-     "page": "https://www.minigoldenretrievers.com/guide/mini-golden-retriever-brand-breed-overview-florida/",
-     "impr": 8
+     "page": "https://www.minigoldenretrievers.com/guide/mini-golden-retriever-puppy-price-tampa-florida/",
+     "impr": 5
     },
     {
-     "page": "https://www.minigoldenretrievers.com/guide/mini-golden-retriever-brand-breed-overview-new-york/",
+     "page": "https://www.minigoldenretrievers.com/guide/mini-golden-retriever-puppy-price-san-diego-california/",
      "impr": 3
     }
    ]
   }
  ],
  "geo_demand": {
-  "Florida": 30,
-  "Chattanooga, Tennessee": 15,
+  "Florida": 31,
+  "Chattanooga, Tennessee": 14,
   "Kansas": 14,
   "Long Island, New York": 5,
+  "Tulsa, Oklahoma": 5,
   "Wichita, Kansas": 4,
   "California": 3,
   "Georgia": 2,
   "Baton Rouge, Louisiana": 2,
-  "Lexington, Kentucky": 2,
-  "Little Rock, Arkansas": 2,
   "New York": 1,
   "Bend, Oregon": 1,
-  "Allentown, Pennsylvania": 1,
+  "Oregon": 1,
+  "Little Rock, Arkansas": 1,
   "Riverside, California": 1
  },
  "expansion": {
   "enabled": true,
-  "pending_before": 14,
-  "added": [
-   "Anchorage, Alaska",
-   "Delaware",
-   "Wilmington, Delaware",
-   "Montana",
-   "Billings, Montana",
-   "Bozeman, Montana",
-   "South Dakota",
-   "Sioux Falls, South Dakota",
-   "North Dakota",
-   "Fargo, North Dakota"
-  ],
+  "pending_before": 16,
+  "added": [],
   "total_pages_in_map": 249,
   "cap": 280
  }
